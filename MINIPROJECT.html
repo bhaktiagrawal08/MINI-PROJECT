@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yap Central</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="miniproject.css">
+</head>
+<body>
+
+    <!-- Navigation bar -->
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Yap Central</a>
+            <div class="d-flex gap-3 align-items-center">
+                <a href="#rules" class="text-white text-decoration-none">Rules</a>
+                <a href="#create-post" class="btn btn-primary btn-sm">New Post</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page banner -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Yap Central</h1>
+            <p>A community page for random thoughts, unpopular opinions, and debates.</p>
+        </div>
+    </header>
+
+    <!-- Main content -->
+    <main class="container my-4">
+        <div class="row g-4">
+
+            <!-- Left sidebar: Topics -->
+            <div class="col-md-3">
+                <div class="box">
+                    <h3>Topics</h3>
+                    <ul class="topic-list">
+                        <li><a href="#all-posts">All Posts</a></li>
+                        <li><a href="#thoughts">Random Thoughts</a></li>
+                        <li><a href="#opinions">Unpopular Opinions</a></li>
+                        <li><a href="#debates">Debates</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Center column: Posts -->
+            <div class="col-md-6" id="all-posts">
+
+                <div class="box post-box" id="debates">
+                    <span class="tag tag-debate">Debate</span>
+                    <p class="meta-text">Posted by rohan • 20 mins ago</p>
+                    <h2>Is cereal a soup?</h2>
+                    <p>
+                        It has a liquid base with solid pieces in a bowl and you eat it with a spoon.
+                        By definition, cold milk and cereal is pretty close to soup.
+                    </p>
+                    <div class="post-footer">
+                        <span class="vote-pill">Agree: 48</span>
+                        <span class="vote-pill">Disagree: 92</span>
+                        <span class="comment-count">14 comments</span>
+                    </div>
+                </div>
+
+                <div class="box post-box" id="opinions">
+                    <span class="tag tag-opinion">Unpopular Opinion</span>
+                    <p class="meta-text">Posted by dev • 2 hours ago</p>
+                    <h2>Dark mode hurts my eyes more than light mode</h2>
+                    <p>
+                        Bright white text on a dark background strains my eyes after a while.
+                        Lowering the brightness on a normal light screen feels easier to read.
+                    </p>
+                    <div class="post-footer">
+                        <span class="vote-pill">Agree: 31</span>
+                        <span class="vote-pill">Disagree: 115</span>
+                        <span class="comment-count">29 comments</span>
+                    </div>
+                </div>
+
+                <div class="box post-box" id="thoughts">
+                    <span class="tag tag-thought">Random Thought</span>
+                    <p class="meta-text">Posted by ananya • 5 hours ago</p>
+                    <h2>We never see our own face directly</h2>
+                    <p>
+                        We only see ourselves in mirrors, reflections, or photos, never directly
+                        the way other people see us.
+                    </p>
+                    <div class="post-footer">
+                        <span class="vote-pill">Likes: 184</span>
+                        <span class="comment-count">9 comments</span>
+                    </div>
+                </div>
+
+                <!-- Create post form section -->
+                <div class="box post-box" id="create-post">
+                    <h2>Create a Post</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Category</label>
+                            <select class="form-select">
+                                <option>Random Thought</option>
+                                <option>Unpopular Opinion</option>
+                                <option>Debate</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Title</label>
+                            <input type="text" class="form-control" placeholder="Enter your topic title">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Your Thoughts</label>
+                            <textarea class="form-control" rows="3" placeholder="Write your post here..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Submit Post</button>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Right sidebar: Poll and rules -->
+            <div class="col-md-3" id="rules">
+                <div class="box">
+                    <h3>Quick Poll</h3>
+                    <p class="poll-question">Pineapple on pizza?</p>
+                    <p class="small-note">No — 68%</p>
+                    <div class="progress mb-3" style="height: 10px;">
+                        <div class="progress-bar bg-dark" style="width: 68%;"></div>
+                    </div>
+                    <p class="small-note">Yes — 32%</p>
+                    <div class="progress" style="height: 10px;">
+                        <div class="progress-bar bg-secondary" style="width: 32%;"></div>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <h3>Community Rules</h3>
+                    <ol class="rules-list">
+                        <li>Keep debates friendly.</li>
+                        <li>No spam or abusive words.</li>
+                        <li>Choose the right category.</li>
+                    </ol>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
